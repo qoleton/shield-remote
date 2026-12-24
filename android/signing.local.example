@@ -1,0 +1,4 @@
+# Copy to signing.local, which stays out of git. The key is made on the first build.
+# Keep both: updates only install over the old app when they are signed with the same key.
+KEY="$HOME/.android/shieldremote.keystore"
+KEY_PASS=change-me

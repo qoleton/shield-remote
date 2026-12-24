@@ -39,6 +39,16 @@ Click the gear on the remote, or right-click the icon by the clock and choose **
 
 The pin keeps the remote open when you click somewhere else.
 
+## On an Android phone
+
+The phone version has the same buttons, its own pairing and its own settings. It needs Android 8 or newer.
+
+1. On the phone, download `ShieldRemote.apk` from **Releases** and open it. Android asks you to allow installs from the app you opened it with, and may warn that it doesn't know the developer.
+2. Open **Shield Remote** and pick your TV. The phone has to be on the same Wi-Fi.
+3. Type the 6 characters from the TV.
+
+Hold an arrow to keep moving, or hold OK for a long press. The phone's volume buttons control the TV while the remote is open; you can turn that off in its settings, next to the name, color and app buttons.
+
 ## If something doesn't work
 
 - **No TV found:** check that both are on the same network (not a guest Wi-Fi). You can also type the TV's address in Settings; it is in the TV's network settings.
@@ -47,7 +57,7 @@ The pin keeps the remote open when you click somewhere else.
 
 ## What it stores
 
-Settings and the pairing key are in `%APPDATA%\ShieldRemote`, on your PC only. The app talks to your TV and nothing else: no account, no internet, no tracking. Don't share `identity.bin`.
+Settings and the pairing key are in `%APPDATA%\ShieldRemote`, on your PC only. The app talks to your TV and nothing else: no account, no internet, no tracking. Don't share `identity.bin`. The phone version keeps the same things in its own private storage.
 
 ## Build it
 
@@ -56,6 +66,8 @@ Run `build.cmd`. It uses the C# compiler that comes with Windows.
 The tests run against a pretend TV and need Python with `androidtvremote2` and `cryptography`:
 
     bash test/run.sh python some/empty/folder
+
+The phone version is in `android`. Copy `signing.local.example` to `signing.local`, choose a password, and run `bash android/build.sh` (needs a JDK 17 and the Android SDK). `android/test/run.sh` tests its connection and `android/test/screens.sh` goes through its screens, both on the PC.
 
 The protocol is Android TV Remote v2, as documented by [androidtvremote2](https://github.com/tronikos/androidtvremote2).
 

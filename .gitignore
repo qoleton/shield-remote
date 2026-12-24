@@ -3,3 +3,7 @@
 settings.json
 identity.bin
 __pycache__/
+*.apk
+android/build/
+android/signing.local
+*.keystore
