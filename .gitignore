@@ -1,0 +1,5 @@
+*.exe
+*.zip
+settings.json
+identity.bin
+__pycache__/
