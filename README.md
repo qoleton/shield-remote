@@ -58,3 +58,7 @@ The tests run against a pretend TV and need Python with `androidtvremote2` and `
     bash test/run.sh python some/empty/folder
 
 The protocol is Android TV Remote v2, as documented by [androidtvremote2](https://github.com/tronikos/androidtvremote2).
+
+## License
+
+[MIT](LICENSE)
